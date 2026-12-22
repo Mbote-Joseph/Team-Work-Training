@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+id_rsa*
+credentials.json
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.log
