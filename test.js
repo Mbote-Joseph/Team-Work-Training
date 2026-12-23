@@ -5,3 +5,5 @@ function sayHello(name) {
 }
 
 sayHello(name);
+
+sayHello(name)
